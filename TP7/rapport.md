@@ -589,6 +589,22 @@ Courbes de `train/loss` et `val/recall@k` des runs `cub_triplet` (vert) et `cub_
 
     -> Sur les deux tâches, l'espace appris dépend surtout de ce qu'on définit comme « semblable » (augmentations, étiquettes) et du budget, et on le juge sur une mesure faite sur des données non vues (k-NN, Recall@k), jamais sur la perte.
 
+### Question 3
+
+- **Recommandation argumentée : une entreprise dispose d'un million d'images non annotées et de 5 000 images annotées. Quand recommanderiez-vous un pré-entraînement auto-supervisé ? Et pour construire un moteur de recherche de produits similaires, quelle perte choisiriez-vous, et à quel coût de calcul ?**
+
+    **Pré-entraînement auto-supervisé :** on le recommanderait ici, car **les étiquettes sont rares** : 5 000 images annotées, soit 0.5 % du million d'images. C'est la situation de l'exercice 2 : avec 1 % des étiquettes, la sonde sur le SimCLR de l'enseignant atteint 0.8070, contre 0.6526 pour le supervisé entraîné sur 10 fois plus d'étiquettes. Avec toutes les étiquettes, au contraire, le supervisé gagne (0.9271 contre 0.8753 en k-NN) et coûte bien moins cher.
+
+    Il est surtout utile si les images de l'entreprise sont **loin d'ImageNet** (images industrielles, médicales…). Si elles en sont proches, on commencerait par un encodeur ImageNet, qui est gratuit : sur CUB, il fait presque aussi bien que nos fine-tunings (0.4784 de R@1, contre 0.5039 au mieux).
+
+    Le coût est élevé, car SimCLR demande des **centaines d'époques et de grands batchs**. L'enseignant a demandé 51 min pour 500 époques sur 50 000 images de 32 px. Un million d'images, c'est 20 fois plus d'images, et à 224 px un ResNet-18 standard calcule environ 3 fois plus qu'à 32 px dans notre version sans pas 2 ni max-pooling. On estime donc environ **50 h de GPU entier** pour 500 époques, ou environ 10 h pour 100 époques, avec un chargement des données qui risque de limiter le débit (exercice 3).
+
+    **Moteur de recherche de produits :** on choisirait **ArcFace**, entraîné sur les 5 000 images annotées en partant de l'encodeur pré-entraîné. Dans nos mesures, il bat le triplet de 2.2 points de R@1 en moyenne sur deux graines, et c'est le seul qui dépasse la référence pour tous les $k$ (0.5039 de R@1 avec un taux de $3 \cdot 10^{-5}$). Il faut des identifiants de produit avec plusieurs images chacun, une validation sur des produits jamais vus pour choisir l'époque, et plusieurs graines, car les écarts sont proches du bruit.
+
+    Ce fine-tuning coûte peu : environ **1.5 min sur un H100** pour 15 époques sur CUB, dont le jeu d'entraînement a une taille proche de 5 000 images. La recherche est aussi bon marché : un million d'embeddings de dimension 128 occupe 0.5 Go en fp32, et un k-NN se réduit à un produit matriciel.
+
+    -> On recommande un pré-entraînement auto-supervisé coûteux sur le million d'images seulement si les images sont loin d'ImageNet, puis un fine-tuning ArcFace de quelques minutes sur les 5 000 images annotées.
+
 ---
 ---
 
