@@ -1,0 +1,6 @@
+EASE λ = 100 : NDCG@10 val 0.0478
+EASE λ = 300 : NDCG@10 val 0.0492
+EASE λ = 1000 : NDCG@10 val 0.0471
+EASE λ = 3000 : NDCG@10 val 0.0442
+{'tag': 'ease', 'model': 'ease', 'split': 'llo', 'lambda': 300, 'R@10': 0.0972, 'NDCG@10': 0.0476, 'R@20': 0.1642, 'NDCG@20': 0.0644, 'HR@10_s100': 0.6882, 'avg_pop': 0.2314, 'coverage': 0.3748, 'pct_popular': 0.9539, 'dGAP_N': 0.5938, 'dGAP_D': 0.504, 'dGAP_B': 0.3558, 'R@20_tail': 0.0383}
+1.5 s

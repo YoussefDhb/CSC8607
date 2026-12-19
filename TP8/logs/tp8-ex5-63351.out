@@ -1,0 +1,412 @@
+époque   1  perte 7.6635  1.4 s
+époque   2  perte 7.3981  0.3 s
+époque   3  perte 7.1624  0.3 s
+époque   4  perte 6.9504  0.3 s
+époque   5  perte 6.7926  0.3 s  NDCG@10 val 0.0581
+époque   6  perte 6.6595  0.3 s
+époque   7  perte 6.5334  0.3 s
+époque   8  perte 6.3993  0.3 s
+époque   9  perte 6.2811  0.3 s
+époque  10  perte 6.1768  0.3 s  NDCG@10 val 0.1095
+époque  11  perte 6.0944  0.3 s
+époque  12  perte 6.0306  0.3 s
+époque  13  perte 5.9805  0.3 s
+époque  14  perte 5.9352  0.4 s
+époque  15  perte 5.8875  0.3 s  NDCG@10 val 0.1435
+époque  16  perte 5.8540  0.3 s
+époque  17  perte 5.8242  0.3 s
+époque  18  perte 5.7965  0.3 s
+époque  19  perte 5.7731  0.3 s
+époque  20  perte 5.7491  0.3 s  NDCG@10 val 0.1582
+époque  21  perte 5.7264  0.3 s
+époque  22  perte 5.7070  0.3 s
+époque  23  perte 5.6898  0.3 s
+époque  24  perte 5.6680  0.3 s
+époque  25  perte 5.6577  0.3 s  NDCG@10 val 0.1664
+époque  26  perte 5.6421  0.3 s
+époque  27  perte 5.6286  0.3 s
+époque  28  perte 5.6217  0.3 s
+époque  29  perte 5.6098  0.3 s
+époque  30  perte 5.5947  0.3 s  NDCG@10 val 0.1756
+époque  31  perte 5.5959  0.3 s
+époque  32  perte 5.5750  0.3 s
+époque  33  perte 5.5702  0.3 s
+époque  34  perte 5.5630  0.3 s
+époque  35  perte 5.5555  0.3 s  NDCG@10 val 0.1798
+époque  36  perte 5.5489  0.3 s
+époque  37  perte 5.5401  0.3 s
+époque  38  perte 5.5322  0.3 s
+époque  39  perte 5.5250  0.3 s
+époque  40  perte 5.5214  0.3 s  NDCG@10 val 0.1858
+époque  41  perte 5.5106  0.3 s
+époque  42  perte 5.5130  0.3 s
+époque  43  perte 5.5071  0.3 s
+époque  44  perte 5.5008  0.3 s
+époque  45  perte 5.4970  0.3 s  NDCG@10 val 0.1884
+époque  46  perte 5.4884  0.3 s
+époque  47  perte 5.4856  0.3 s
+époque  48  perte 5.4825  0.3 s
+époque  49  perte 5.4748  0.3 s
+époque  50  perte 5.4758  0.3 s  NDCG@10 val 0.1909
+époque  51  perte 5.4741  0.3 s
+époque  52  perte 5.4668  0.3 s
+époque  53  perte 5.4645  0.3 s
+époque  54  perte 5.4590  0.3 s
+époque  55  perte 5.4571  0.3 s  NDCG@10 val 0.1908
+époque  56  perte 5.4567  0.3 s
+époque  57  perte 5.4510  0.3 s
+époque  58  perte 5.4495  0.3 s
+époque  59  perte 5.4497  0.3 s
+époque  60  perte 5.4451  0.3 s  NDCG@10 val 0.1928
+époque  61  perte 5.4403  0.3 s
+époque  62  perte 5.4377  0.3 s
+époque  63  perte 5.4412  0.3 s
+époque  64  perte 5.4312  0.3 s
+époque  65  perte 5.4366  0.3 s  NDCG@10 val 0.1931
+époque  66  perte 5.4360  0.3 s
+époque  67  perte 5.4305  0.3 s
+époque  68  perte 5.4293  0.3 s
+époque  69  perte 5.4195  0.3 s
+époque  70  perte 5.4173  0.3 s  NDCG@10 val 0.1945
+époque  71  perte 5.4210  0.3 s
+époque  72  perte 5.4187  0.3 s
+époque  73  perte 5.4208  0.3 s
+époque  74  perte 5.4126  0.3 s
+époque  75  perte 5.4111  0.3 s  NDCG@10 val 0.1936
+époque  76  perte 5.4137  0.3 s
+époque  77  perte 5.4089  0.3 s
+époque  78  perte 5.4115  0.3 s
+époque  79  perte 5.4091  0.3 s
+époque  80  perte 5.4117  0.3 s  NDCG@10 val 0.1946
+époque  81  perte 5.4085  0.3 s
+époque  82  perte 5.4066  0.3 s
+époque  83  perte 5.4084  0.3 s
+époque  84  perte 5.3983  0.3 s
+époque  85  perte 5.3999  0.3 s  NDCG@10 val 0.1943
+époque  86  perte 5.4050  0.3 s
+époque  87  perte 5.4005  0.3 s
+époque  88  perte 5.4009  0.3 s
+époque  89  perte 5.3930  0.3 s
+époque  90  perte 5.3937  0.3 s  NDCG@10 val 0.1966
+époque  91  perte 5.3938  0.3 s
+époque  92  perte 5.3933  0.3 s
+époque  93  perte 5.3917  0.3 s
+époque  94  perte 5.3942  0.3 s
+époque  95  perte 5.3956  0.3 s  NDCG@10 val 0.1974
+époque  96  perte 5.3911  0.3 s
+époque  97  perte 5.3860  0.3 s
+époque  98  perte 5.3865  0.3 s
+époque  99  perte 5.3927  0.3 s
+époque 100  perte 5.3836  0.3 s  NDCG@10 val 0.1949
+époque 101  perte 5.3859  0.3 s
+époque 102  perte 5.3817  0.3 s
+époque 103  perte 5.3851  0.3 s
+époque 104  perte 5.3847  0.3 s
+époque 105  perte 5.3804  0.3 s  NDCG@10 val 0.1970
+époque 106  perte 5.3809  0.3 s
+époque 107  perte 5.3787  0.3 s
+époque 108  perte 5.3743  0.3 s
+époque 109  perte 5.3744  0.3 s
+époque 110  perte 5.3757  0.3 s  NDCG@10 val 0.1958
+époque 111  perte 5.3806  0.3 s
+époque 112  perte 5.3722  0.3 s
+époque 113  perte 5.3741  0.3 s
+époque 114  perte 5.3804  0.3 s
+époque 115  perte 5.3733  0.3 s  NDCG@10 val 0.1956
+époque 116  perte 5.3732  0.3 s
+époque 117  perte 5.3772  0.3 s
+époque 118  perte 5.3742  0.3 s
+époque 119  perte 5.3639  0.3 s
+époque 120  perte 5.3682  0.3 s  NDCG@10 val 0.1968
+époque 121  perte 5.3698  0.3 s
+époque 122  perte 5.3709  0.3 s
+époque 123  perte 5.3662  0.3 s
+époque 124  perte 5.3649  0.3 s
+époque 125  perte 5.3622  0.3 s  NDCG@10 val 0.1990
+époque 126  perte 5.3706  0.3 s
+époque 127  perte 5.3678  0.3 s
+époque 128  perte 5.3609  0.3 s
+époque 129  perte 5.3657  0.3 s
+époque 130  perte 5.3667  0.3 s  NDCG@10 val 0.2001
+époque 131  perte 5.3595  0.3 s
+époque 132  perte 5.3618  0.3 s
+époque 133  perte 5.3621  0.3 s
+époque 134  perte 5.3616  0.3 s
+époque 135  perte 5.3643  0.3 s  NDCG@10 val 0.1994
+époque 136  perte 5.3655  0.3 s
+époque 137  perte 5.3563  0.3 s
+époque 138  perte 5.3661  0.3 s
+époque 139  perte 5.3635  0.3 s
+époque 140  perte 5.3630  0.3 s  NDCG@10 val 0.1974
+époque 141  perte 5.3581  0.3 s
+époque 142  perte 5.3604  0.3 s
+époque 143  perte 5.3647  0.3 s
+époque 144  perte 5.3575  0.3 s
+époque 145  perte 5.3546  0.3 s  NDCG@10 val 0.1982
+époque 146  perte 5.3588  0.3 s
+époque 147  perte 5.3521  0.3 s
+époque 148  perte 5.3559  0.3 s
+époque 149  perte 5.3508  0.3 s
+époque 150  perte 5.3573  0.3 s  NDCG@10 val 0.1978
+époque 151  perte 5.3496  0.3 s
+époque 152  perte 5.3549  0.3 s
+époque 153  perte 5.3504  0.3 s
+époque 154  perte 5.3554  0.3 s
+époque 155  perte 5.3507  0.3 s  NDCG@10 val 0.1992
+époque 156  perte 5.3523  0.3 s
+époque 157  perte 5.3515  0.3 s
+époque 158  perte 5.3556  0.3 s
+époque 159  perte 5.3479  0.3 s
+époque 160  perte 5.3482  0.3 s  NDCG@10 val 0.1996
+époque 161  perte 5.3418  0.3 s
+époque 162  perte 5.3505  0.3 s
+époque 163  perte 5.3476  0.3 s
+époque 164  perte 5.3504  0.3 s
+époque 165  perte 5.3464  0.3 s  NDCG@10 val 0.1973
+époque 166  perte 5.3488  0.3 s
+époque 167  perte 5.3421  0.3 s
+époque 168  perte 5.3477  0.3 s
+époque 169  perte 5.3479  0.3 s
+époque 170  perte 5.3386  0.3 s  NDCG@10 val 0.1988
+époque 171  perte 5.3509  0.3 s
+époque 172  perte 5.3471  0.3 s
+époque 173  perte 5.3536  0.3 s
+époque 174  perte 5.3457  0.3 s
+époque 175  perte 5.3448  0.3 s  NDCG@10 val 0.1993
+époque 176  perte 5.3427  0.3 s
+époque 177  perte 5.3431  0.3 s
+époque 178  perte 5.3447  0.3 s
+époque 179  perte 5.3420  0.3 s
+époque 180  perte 5.3430  0.3 s  NDCG@10 val 0.1974
+époque 181  perte 5.3425  0.3 s
+époque 182  perte 5.3436  0.3 s
+époque 183  perte 5.3445  0.3 s
+époque 184  perte 5.3430  0.3 s
+époque 185  perte 5.3413  0.3 s  NDCG@10 val 0.2007
+époque 186  perte 5.3390  0.3 s
+époque 187  perte 5.3424  0.3 s
+époque 188  perte 5.3398  0.3 s
+époque 189  perte 5.3445  0.3 s
+époque 190  perte 5.3370  0.3 s  NDCG@10 val 0.2020
+époque 191  perte 5.3375  0.3 s
+époque 192  perte 5.3485  0.3 s
+époque 193  perte 5.3464  0.3 s
+époque 194  perte 5.3430  0.3 s
+époque 195  perte 5.3321  0.3 s  NDCG@10 val 0.1992
+époque 196  perte 5.3359  0.3 s
+époque 197  perte 5.3370  0.3 s
+époque 198  perte 5.3339  0.3 s
+époque 199  perte 5.3379  0.3 s
+époque 200  perte 5.3351  0.3 s  NDCG@10 val 0.2025
+{'tag': 'ce', 'model': 'sasrec', 'split': 'llo', 'loss': 'ce-full', 'shuffle': 0, 'padding_mask': 0, 'dim': 64, 'max_len': 200, 'seed': 0, 'best_epoch': 200, 'NDCG10_val': 0.2025, 'train_min': 1.13, 'R@10': 0.3245, 'NDCG@10': 0.1893, 'R@20': 0.4329, 'NDCG@20': 0.2167, 'HR@10_s100': 0.8296, 'avg_pop': 0.1303, 'coverage': 0.69, 'pct_popular': 0.6561, 'dGAP_N': -0.1937, 'dGAP_D': -0.1614, 'dGAP_B': -0.1708, 'R@20_tail': 0.3435}
+époque   1  perte 7.6622  0.8 s
+époque   2  perte 7.4501  0.3 s
+époque   3  perte 7.3865  0.3 s
+époque   4  perte 7.3278  0.3 s
+époque   5  perte 7.2310  0.3 s  NDCG@10 val 0.0216
+époque   6  perte 7.1573  0.3 s
+époque   7  perte 7.1050  0.3 s
+époque   8  perte 7.0617  0.3 s
+époque   9  perte 7.0295  0.3 s
+époque  10  perte 7.0057  0.3 s  NDCG@10 val 0.0250
+époque  11  perte 6.9811  0.3 s
+époque  12  perte 6.9645  0.3 s
+époque  13  perte 6.9483  0.3 s
+époque  14  perte 6.9280  0.3 s
+époque  15  perte 6.9085  0.3 s  NDCG@10 val 0.0280
+époque  16  perte 6.8943  0.3 s
+époque  17  perte 6.8774  0.3 s
+époque  18  perte 6.8693  0.3 s
+époque  19  perte 6.8570  0.3 s
+époque  20  perte 6.8458  0.3 s  NDCG@10 val 0.0305
+époque  21  perte 6.8381  0.3 s
+époque  22  perte 6.8275  0.3 s
+époque  23  perte 6.8227  0.3 s
+époque  24  perte 6.8154  0.3 s
+époque  25  perte 6.8124  0.3 s  NDCG@10 val 0.0330
+époque  26  perte 6.8056  0.3 s
+époque  27  perte 6.7989  0.3 s
+époque  28  perte 6.7987  0.3 s
+époque  29  perte 6.7932  0.3 s
+époque  30  perte 6.7864  0.3 s  NDCG@10 val 0.0319
+époque  31  perte 6.7899  0.3 s
+époque  32  perte 6.7807  0.3 s
+époque  33  perte 6.7790  0.3 s
+époque  34  perte 6.7777  0.3 s
+époque  35  perte 6.7739  0.3 s  NDCG@10 val 0.0333
+époque  36  perte 6.7709  0.3 s
+époque  37  perte 6.7628  0.3 s
+époque  38  perte 6.7627  0.3 s
+époque  39  perte 6.7582  0.3 s
+époque  40  perte 6.7584  0.3 s  NDCG@10 val 0.0342
+époque  41  perte 6.7553  0.3 s
+époque  42  perte 6.7530  0.3 s
+époque  43  perte 6.7522  0.3 s
+époque  44  perte 6.7477  0.3 s
+époque  45  perte 6.7463  0.3 s  NDCG@10 val 0.0350
+époque  46  perte 6.7418  0.3 s
+époque  47  perte 6.7411  0.3 s
+époque  48  perte 6.7374  0.3 s
+époque  49  perte 6.7351  0.3 s
+époque  50  perte 6.7338  0.3 s  NDCG@10 val 0.0356
+époque  51  perte 6.7318  0.3 s
+époque  52  perte 6.7308  0.3 s
+époque  53  perte 6.7288  0.3 s
+époque  54  perte 6.7264  0.3 s
+époque  55  perte 6.7228  0.3 s  NDCG@10 val 0.0346
+époque  56  perte 6.7221  0.3 s
+époque  57  perte 6.7170  0.3 s
+époque  58  perte 6.7176  0.3 s
+époque  59  perte 6.7157  0.3 s
+époque  60  perte 6.7147  0.3 s  NDCG@10 val 0.0348
+époque  61  perte 6.7173  0.3 s
+époque  62  perte 6.7117  0.3 s
+époque  63  perte 6.7124  0.3 s
+époque  64  perte 6.7090  0.3 s
+époque  65  perte 6.7072  0.3 s  NDCG@10 val 0.0350
+époque  66  perte 6.7094  0.3 s
+époque  67  perte 6.7038  0.3 s
+époque  68  perte 6.7049  0.3 s
+époque  69  perte 6.7014  0.3 s
+époque  70  perte 6.6995  0.3 s  NDCG@10 val 0.0362
+époque  71  perte 6.7018  0.3 s
+époque  72  perte 6.6976  0.3 s
+époque  73  perte 6.6990  0.3 s
+époque  74  perte 6.6961  0.3 s
+époque  75  perte 6.6959  0.3 s  NDCG@10 val 0.0363
+époque  76  perte 6.6969  0.3 s
+époque  77  perte 6.6931  0.3 s
+époque  78  perte 6.6949  0.3 s
+époque  79  perte 6.6902  0.3 s
+époque  80  perte 6.6912  0.3 s  NDCG@10 val 0.0362
+époque  81  perte 6.6902  0.3 s
+époque  82  perte 6.6916  0.3 s
+époque  83  perte 6.6909  0.3 s
+époque  84  perte 6.6852  0.3 s
+époque  85  perte 6.6878  0.3 s  NDCG@10 val 0.0364
+époque  86  perte 6.6838  0.3 s
+époque  87  perte 6.6851  0.3 s
+époque  88  perte 6.6884  0.3 s
+époque  89  perte 6.6838  0.3 s
+époque  90  perte 6.6795  0.3 s  NDCG@10 val 0.0374
+époque  91  perte 6.6804  0.3 s
+époque  92  perte 6.6809  0.3 s
+époque  93  perte 6.6776  0.3 s
+époque  94  perte 6.6810  0.3 s
+époque  95  perte 6.6801  0.3 s  NDCG@10 val 0.0358
+époque  96  perte 6.6788  0.3 s
+époque  97  perte 6.6751  0.3 s
+époque  98  perte 6.6733  0.3 s
+époque  99  perte 6.6782  0.3 s
+époque 100  perte 6.6751  0.3 s  NDCG@10 val 0.0366
+époque 101  perte 6.6741  0.3 s
+époque 102  perte 6.6720  0.3 s
+époque 103  perte 6.6727  0.3 s
+époque 104  perte 6.6742  0.3 s
+époque 105  perte 6.6699  0.4 s  NDCG@10 val 0.0361
+époque 106  perte 6.6710  0.3 s
+époque 107  perte 6.6671  0.3 s
+époque 108  perte 6.6674  0.3 s
+époque 109  perte 6.6688  0.3 s
+époque 110  perte 6.6671  0.3 s  NDCG@10 val 0.0355
+époque 111  perte 6.6673  0.3 s
+époque 112  perte 6.6639  0.3 s
+époque 113  perte 6.6640  0.3 s
+époque 114  perte 6.6670  0.3 s
+époque 115  perte 6.6637  0.3 s  NDCG@10 val 0.0369
+époque 116  perte 6.6648  0.3 s
+époque 117  perte 6.6641  0.3 s
+époque 118  perte 6.6620  0.3 s
+époque 119  perte 6.6616  0.3 s
+époque 120  perte 6.6632  0.3 s  NDCG@10 val 0.0374
+époque 121  perte 6.6621  0.3 s
+époque 122  perte 6.6640  0.3 s
+époque 123  perte 6.6603  0.3 s
+époque 124  perte 6.6586  0.3 s
+époque 125  perte 6.6576  0.3 s  NDCG@10 val 0.0362
+époque 126  perte 6.6604  0.3 s
+époque 127  perte 6.6591  0.3 s
+époque 128  perte 6.6556  0.3 s
+époque 129  perte 6.6539  0.3 s
+époque 130  perte 6.6556  0.3 s  NDCG@10 val 0.0381
+époque 131  perte 6.6562  0.3 s
+époque 132  perte 6.6546  0.3 s
+époque 133  perte 6.6543  0.3 s
+époque 134  perte 6.6552  0.3 s
+époque 135  perte 6.6538  0.3 s  NDCG@10 val 0.0375
+époque 136  perte 6.6563  0.3 s
+époque 137  perte 6.6529  0.3 s
+époque 138  perte 6.6528  0.3 s
+époque 139  perte 6.6555  0.3 s
+époque 140  perte 6.6559  0.3 s  NDCG@10 val 0.0378
+époque 141  perte 6.6528  0.3 s
+époque 142  perte 6.6508  0.3 s
+époque 143  perte 6.6539  0.3 s
+époque 144  perte 6.6509  0.3 s
+époque 145  perte 6.6492  0.3 s  NDCG@10 val 0.0379
+époque 146  perte 6.6518  0.3 s
+époque 147  perte 6.6482  0.3 s
+époque 148  perte 6.6493  0.3 s
+époque 149  perte 6.6476  0.3 s
+époque 150  perte 6.6487  0.3 s  NDCG@10 val 0.0370
+époque 151  perte 6.6447  0.3 s
+époque 152  perte 6.6487  0.3 s
+époque 153  perte 6.6450  0.3 s
+époque 154  perte 6.6498  0.3 s
+époque 155  perte 6.6473  0.3 s  NDCG@10 val 0.0379
+époque 156  perte 6.6428  0.3 s
+époque 157  perte 6.6484  0.3 s
+époque 158  perte 6.6479  0.3 s
+époque 159  perte 6.6463  0.3 s
+époque 160  perte 6.6439  0.3 s  NDCG@10 val 0.0372
+époque 161  perte 6.6440  0.3 s
+époque 162  perte 6.6445  0.3 s
+époque 163  perte 6.6451  0.3 s
+époque 164  perte 6.6447  0.3 s
+époque 165  perte 6.6426  0.3 s  NDCG@10 val 0.0389
+époque 166  perte 6.6445  0.3 s
+époque 167  perte 6.6421  0.3 s
+époque 168  perte 6.6430  0.3 s
+époque 169  perte 6.6441  0.3 s
+époque 170  perte 6.6364  0.3 s  NDCG@10 val 0.0382
+époque 171  perte 6.6430  0.3 s
+époque 172  perte 6.6420  0.3 s
+époque 173  perte 6.6442  0.3 s
+époque 174  perte 6.6413  0.3 s
+époque 175  perte 6.6409  0.3 s  NDCG@10 val 0.0365
+époque 176  perte 6.6398  0.3 s
+époque 177  perte 6.6408  0.3 s
+époque 178  perte 6.6397  0.3 s
+époque 179  perte 6.6393  0.4 s
+époque 180  perte 6.6416  0.4 s  NDCG@10 val 0.0363
+époque 181  perte 6.6391  0.4 s
+époque 182  perte 6.6382  0.4 s
+époque 183  perte 6.6376  0.3 s
+époque 184  perte 6.6385  0.3 s
+époque 185  perte 6.6385  0.3 s  NDCG@10 val 0.0385
+époque 186  perte 6.6383  0.3 s
+époque 187  perte 6.6382  0.3 s
+époque 188  perte 6.6357  0.3 s
+époque 189  perte 6.6385  0.3 s
+époque 190  perte 6.6352  0.3 s  NDCG@10 val 0.0381
+époque 191  perte 6.6362  0.3 s
+époque 192  perte 6.6384  0.3 s
+époque 193  perte 6.6399  0.3 s
+époque 194  perte 6.6375  0.3 s
+époque 195  perte 6.6357  0.3 s  NDCG@10 val 0.0387
+époque 196  perte 6.6368  0.3 s
+époque 197  perte 6.6353  0.3 s
+époque 198  perte 6.6314  0.3 s
+époque 199  perte 6.6343  0.3 s
+époque 200  perte 6.6347  0.3 s  NDCG@10 val 0.0369
+{'tag': 'shuffled', 'model': 'sasrec', 'split': 'llo', 'loss': 'ce-full', 'shuffle': 1, 'padding_mask': 0, 'dim': 64, 'max_len': 200, 'seed': 0, 'best_epoch': 165, 'NDCG10_val': 0.0389, 'train_min': 1.12, 'R@10': 0.0705, 'NDCG@10': 0.0353, 'R@20': 0.1215, 'NDCG@20': 0.048, 'HR@10_s100': 0.6864, 'avg_pop': 0.1899, 'coverage': 0.6929, 'pct_popular': 0.8145, 'dGAP_N': 0.0179, 'dGAP_D': 0.2214, 'dGAP_B': 0.289, 'R@20_tail': 0.0415}
+époque   1  perte 7.6632  0.8 s  NDCG@10 val 0.0049
+{'tag': 'padmask', 'model': 'sasrec', 'split': 'llo', 'loss': 'ce-full', 'shuffle': 0, 'padding_mask': 1, 'dim': 64, 'max_len': 200, 'seed': 0, 'best_epoch': 1, 'NDCG10_val': 0.0049, 'train_min': 0.01, 'R@10': 0.0091, 'NDCG@10': 0.0045, 'R@20': 0.0157, 'NDCG@20': 0.0062, 'HR@10_s100': 0.0974, 'avg_pop': 0.166, 'coverage': 0.0545, 'pct_popular': 0.6936, 'dGAP_N': 1.1047, 'dGAP_D': 0.0767, 'dGAP_B': -0.5174, 'R@20_tail': 0.0}
+torch 2.14.0+cu130
+cpu  train | NaN : False | positions NaN de la ligne 0 : [] | ligne 1 : False | norme de la sortie en position 0 : 4.005
+cpu  eval  | NaN : True | positions NaN de la ligne 0 : [0, 1, 2, 3, 4, 5] | ligne 1 : False | norme de la sortie en position 0 : nan
+cuda train | NaN : False | positions NaN de la ligne 0 : [] | ligne 1 : False | norme de la sortie en position 0 : 4.467
+cuda eval  | NaN : True | positions NaN de la ligne 0 : [0, 1, 2, 3, 4, 5] | ligne 1 : False | norme de la sortie en position 0 : nan
+3706 films, D = 64, 6040 requêtes, jusqu'à 2313 films déjà vus par utilisateur
+listes identiques à torch.topk : 1.0000 des utilisateurs ; Recall@10 FAISS 0.3245
+latence : 716.2 ms pour 6040 requêtes en un lot (118.6 µs par requête) ; 0.383 ms pour une requête seule (k = 2323, 4 fils)
