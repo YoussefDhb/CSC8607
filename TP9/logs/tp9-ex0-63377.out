@@ -1,0 +1,16 @@
+python       3.10.21
+torch        2.14.0+cu130 | CUDA 13.0
+numpy        2.2.6
+pandas       2.3.3
+matplotlib   3.10.9
+tensorboard  2.20.0
+transformers 5.20.2
+W1219 10:58:34.983000 21 site-packages/torch/utils/_pytree.py:630] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+W1219 10:58:35.080000 21 site-packages/torch/utils/_pytree.py:630] <enum 'ScaleCalculationMode'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+chronos      2.3.2
+GPU          NVIDIA L4 | 23.7 Go
+CPU du job   4 | OMP_NUM_THREADS = 4
+données      OK (/mnt/hdd/homes/jromero/tp9/electricity_hourly.npz)
+cache HF     /mnt/hdd/homes/jromero/tp9/hf_hub | hors ligne : 1
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 12013.95it/s]
+Chronos-2-small : quantiles (1, 24, 3), MAE de la médiane 0.017 (amplitude 1), 271 ms sur CPU

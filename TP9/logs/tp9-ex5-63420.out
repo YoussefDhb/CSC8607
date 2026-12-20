@@ -1,0 +1,60 @@
+W1220 12:21:10.074000 21 site-packages/torch/utils/_pytree.py:630] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+W1220 12:21:10.156000 21 site-packages/torch/utils/_pytree.py:630] <enum 'ScaleCalculationMode'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 24589.05it/s]
+autogluon/chronos-2-small : 27,934,624 paramètres, cpu, quantiles du modèle [0.01, 0.05, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 0.95, 0.99]
+./work/preds/chronos-2-small-cpu_fold1.pt : (8988, 24, 9), croisements 0.10 %
+inférence : 32.3 s pour 8988 fenêtres (3.6 s / 1 000)
+W1220 12:21:52.797000 35 site-packages/torch/utils/_pytree.py:630] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+W1220 12:21:52.874000 35 site-packages/torch/utils/_pytree.py:630] <enum 'ScaleCalculationMode'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 4639.10it/s]
+autogluon/chronos-2-small : 27,934,624 paramètres, cuda, quantiles du modèle [0.01, 0.05, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 0.95, 0.99]
+./work/preds/chronos-2-small_fold1.pt : (8988, 24, 9), croisements 0.10 %
+inférence : 12.6 s pour 8988 fenêtres (1.4 s / 1 000)
+W1220 12:22:15.768000 56 site-packages/torch/utils/_pytree.py:630] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+W1220 12:22:15.846000 56 site-packages/torch/utils/_pytree.py:630] <enum 'ScaleCalculationMode'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 4313.44it/s]
+autogluon/chronos-2-small : 27,934,624 paramètres, cuda, quantiles du modèle [0.01, 0.05, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 0.95, 0.99]
+./work/preds/chronos-2-small_fold2.pt : (8988, 24, 9), croisements 0.11 %
+inférence : 4.3 s pour 8988 fenêtres (0.5 s / 1 000)
+W1220 12:22:28.928000 76 site-packages/torch/utils/_pytree.py:630] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+W1220 12:22:28.987000 76 site-packages/torch/utils/_pytree.py:630] <enum 'ScaleCalculationMode'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 4090.18it/s]
+autogluon/chronos-2-small : 27,934,624 paramètres, cuda, quantiles du modèle [0.01, 0.05, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 0.95, 0.99]
+./work/preds/chronos-2-small_fold3.pt : (8988, 24, 9), croisements 0.13 %
+inférence : 4.5 s pour 8988 fenêtres (0.5 s / 1 000)
+W1220 12:22:43.114000 96 site-packages/torch/utils/_pytree.py:630] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+W1220 12:22:43.172000 96 site-packages/torch/utils/_pytree.py:630] <enum 'ScaleCalculationMode'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 2496.23it/s]
+amazon/chronos-2 : 119,477,664 paramètres, cuda, quantiles du modèle [0.01, 0.05, 0.1, 0.15, 0.2, 0.25, 0.3, 0.35, 0.4, 0.45, 0.5, 0.55, 0.6, 0.65, 0.7, 0.75, 0.8, 0.85, 0.9, 0.95, 0.99]
+./work/preds/chronos-2_fold1.pt : (8988, 24, 9), croisements 0.13 %
+inférence : 11.1 s pour 8988 fenêtres (1.2 s / 1 000)
+W1220 12:23:03.010000 116 site-packages/torch/utils/_pytree.py:630] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+W1220 12:23:03.067000 116 site-packages/torch/utils/_pytree.py:630] <enum 'ScaleCalculationMode'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 2467.25it/s]
+amazon/chronos-2 : 119,477,664 paramètres, cuda, quantiles du modèle [0.01, 0.05, 0.1, 0.15, 0.2, 0.25, 0.3, 0.35, 0.4, 0.45, 0.5, 0.55, 0.6, 0.65, 0.7, 0.75, 0.8, 0.85, 0.9, 0.95, 0.99]
+./work/preds/chronos-2_fold2.pt : (8988, 24, 9), croisements 0.13 %
+inférence : 10.9 s pour 8988 fenêtres (1.2 s / 1 000)
+W1220 12:23:23.572000 136 site-packages/torch/utils/_pytree.py:630] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+W1220 12:23:23.624000 136 site-packages/torch/utils/_pytree.py:630] <enum 'ScaleCalculationMode'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 2586.63it/s]
+amazon/chronos-2 : 119,477,664 paramètres, cuda, quantiles du modèle [0.01, 0.05, 0.1, 0.15, 0.2, 0.25, 0.3, 0.35, 0.4, 0.45, 0.5, 0.55, 0.6, 0.65, 0.7, 0.75, 0.8, 0.85, 0.9, 0.95, 0.99]
+./work/preds/chronos-2_fold3.pt : (8988, 24, 9), croisements 0.17 %
+inférence : 11.0 s pour 8988 fenêtres (1.2 s / 1 000)
+W1220 12:23:44.506000 156 site-packages/torch/utils/_pytree.py:630] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+W1220 12:23:44.604000 156 site-packages/torch/utils/_pytree.py:630] <enum 'ScaleCalculationMode'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 2571.87it/s]
+autogluon/chronos-2-synth : 118,985,888 paramètres, cuda, quantiles du modèle [0.01, 0.05, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 0.95, 0.99]
+./work/preds/chronos-2-synth_fold1.pt : (8988, 24, 9), croisements 0.10 %
+inférence : 11.2 s pour 8988 fenêtres (1.2 s / 1 000)
+W1220 12:24:05.292000 176 site-packages/torch/utils/_pytree.py:630] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+W1220 12:24:05.355000 176 site-packages/torch/utils/_pytree.py:630] <enum 'ScaleCalculationMode'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 2507.58it/s]
+autogluon/chronos-2-synth : 118,985,888 paramètres, cuda, quantiles du modèle [0.01, 0.05, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 0.95, 0.99]
+./work/preds/chronos-2-synth_fold2.pt : (8988, 24, 9), croisements 0.10 %
+inférence : 11.0 s pour 8988 fenêtres (1.2 s / 1 000)
+W1220 12:24:25.695000 196 site-packages/torch/utils/_pytree.py:630] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+W1220 12:24:25.752000 196 site-packages/torch/utils/_pytree.py:630] <enum 'ScaleCalculationMode'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 2557.13it/s]
+autogluon/chronos-2-synth : 118,985,888 paramètres, cuda, quantiles du modèle [0.01, 0.05, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 0.95, 0.99]
+./work/preds/chronos-2-synth_fold3.pt : (8988, 24, 9), croisements 0.18 %
+inférence : 11.2 s pour 8988 fenêtres (1.2 s / 1 000)

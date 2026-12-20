@@ -1,0 +1,13 @@
+tcn | pli 3 | 175,002 paramètres | cuda | 24888 h d'entraînement
+pas   200 | entraînement 0.1109 | validation 0.1123  *
+pas   400 | entraînement 0.1064 | validation 0.0986  *
+pas   600 | entraînement 0.1111 | validation 0.0951  *
+pas   800 | entraînement 0.1041 | validation 0.0919  *
+pas  1000 | entraînement 0.1071 | validation 0.0892  *
+pas  1200 | entraînement 0.1033 | validation 0.0878  *
+pas  1400 | entraînement 0.1035 | validation 0.0860  *
+pas  1600 | entraînement 0.0997 | validation 0.0859  *
+pas  1800 | entraînement 0.0964 | validation 0.0843  *
+pas  2000 | entraînement 0.0954 | validation 0.0838  *
+./work/preds/tcn_fold3.pt : (8988, 24, 9), croisements 1.13 %
+{'model': 'tcn', 'fold': 3, 'seed': 0, 'n_params': 175002, 'steps': 2000, 'best_step': 2000, 'val_pinball': 0.08378, 'train_s': 16.9, 'device': 'NVIDIA H100 NVL'}
